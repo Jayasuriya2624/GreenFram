@@ -1,0 +1,32 @@
+@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@400;700;800&family=Public+Sans:wght@300;400;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-headline: "Manrope", sans-serif;
+  --font-body: "Public Sans", sans-serif;
+
+  --color-background: #fafaf3;
+  --color-surface: #fafaf3;
+  --color-surface-container-low: #f4f4ec;
+  --color-surface-container-lowest: #ffffff;
+  --color-surface-container-high: #e8e9df;
+  --color-primary: #406937;
+  --color-primary-container: #c0efb1;
+  --color-on-primary-container: #325b2b;
+  --color-on-surface: #30342c;
+  --color-on-surface-variant: #5d6057;
+  --color-tertiary-container: #fdd3a2;
+  --color-on-tertiary-container: #644722;
+  --color-primary-fixed: #c0efb1;
+}
+
+@layer base {
+  body {
+    @apply bg-background text-on-surface font-body;
+    -webkit-tap-highlight-color: transparent;
+  }
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
